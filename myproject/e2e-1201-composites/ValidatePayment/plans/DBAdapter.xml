@@ -64,5 +64,5 @@
       <uri>META-INF/weblogic-diagnostics.xml</uri>
     </module-descriptor>
   </module-override>
-  <config-root>C:\Oracle\Middleware12c\soa\soa\connectors\plan</config-root>
+  <config-root>C:\Oracle\Middleware14c\soa\soa\connectors\plan</config-root>
 </deployment-plan>

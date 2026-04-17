@@ -8,7 +8,7 @@
   <parent>
     <groupId>com.oracle.soa</groupId>
     <artifactId>soa-project-common</artifactId>
-    <version>12.1.2-0-0</version>
+    <version>14.1.2-0-0</version>
   </parent>
   <properties>
     <serverUrl>${oracleServerUrl}</serverUrl>
@@ -76,84 +76,84 @@
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>SOA-Designtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>SOA-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>BPEL-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>Mediator-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>MDS-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>BC4J-Service-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>ADFm-Designtime-API</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>TopLink</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>ADF-Model-Runtime</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>Oracle-XML-Parser-v2</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>Oracle-JDBC</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>
     <dependency>
       <groupId>com.oracle.adf.library</groupId>
       <artifactId>Oracle-Rules</artifactId>
-      <version>12.1.2-0-0</version>
+      <version>14.1.2-0-0</version>
       <type>pom</type>
       <scope>provided</scope>
     </dependency>

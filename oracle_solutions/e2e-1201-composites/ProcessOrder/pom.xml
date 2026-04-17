@@ -8,7 +8,7 @@
   <parent>
     <groupId>com.oracle.soa</groupId>
     <artifactId>soa-project-common</artifactId>
-    <version>12.1.2-0-0</version>
+    <version>14.1.2-0-0</version>
   </parent>
   <properties>
     <serverUrl>${oracleServerUrl}</serverUrl>
