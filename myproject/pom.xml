@@ -15,10 +15,10 @@
     </modules>
 
 	<properties>
-		<oracleHome>C:\Oracle\Middleware12c</oracleHome>
-		<coherence.version>12.1.3-0-0</coherence.version>
-		<servicebus.version>12.1.3-0-0</servicebus.version>
-		<soa.version>12.1.3-0-0</soa.version>
+		<oracleHome>C:\Oracle\Middleware14c</oracleHome>
+		<coherence.version>14.1.2-0-0</coherence.version>
+		<servicebus.version>14.1.2-0-0</servicebus.version>
+		<soa.version>14.1.2-0-0</soa.version>
 		
 		<serverUrl>localhost:7101</serverUrl>
         <user>weblogic</user>
